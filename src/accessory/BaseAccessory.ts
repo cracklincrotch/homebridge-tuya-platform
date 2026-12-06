@@ -143,7 +143,7 @@ class BaseAccessory {
     
       // Skip non-visible or unhelpful services
       if (service.UUID === this.Service.AccessoryInformation.UUID) return;
-      if (service.UUID === this.Service.BatteryService.UUID) return;
+      if (service.UUID === this.Service.Battery.UUID) return;
 
       this.ensureWifiCharacteristicsRegistered();
 
